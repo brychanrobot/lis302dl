@@ -16,5 +16,5 @@ documentation = "https://docs.rs/crate/lis302dl"
 exclude = [".github/*"]
 
 [dependencies]
-accelerometer = "0.11.0"
+accelerometer = "0.12.0"
 embedded-hal = "0.2"
